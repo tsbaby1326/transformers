@@ -30,6 +30,7 @@ from . import (
     blenderbot_small,
     camembert,
     convbert,
+    cpm,
     ctrl,
     deberta,
     dialogpt,
